@@ -1,7 +1,7 @@
 # pdfse-f26-team
 
 **Investigating:** coming
-**Team:** SanndroP (@SanndroP)
+**Team:** Sandro Paikidze (@SanndroP) · Elene Kipiani (@Elene27)
 
 | Link | Status |
 |---|---|
