@@ -27,4 +27,4 @@ Committed before any real interview. The commit date is the proof. Verdict stays
 - [x] The "we are wrong if" line is copied to the top of your script and your log template
 
 ## After interviews (fill in Week 3)
-**Verdict:** [confirmed / weakened / killed] · **Evidence:** [links to logs] · Record the verdict in `DECISIONS.md`.
+**Verdict:** weakened · **Evidence:** `interview-logs/01-management-student-kiu.md`, `02-civil-engineering-student.md`, `03-physics-student.md`. 0 of 3 raised the CV before we asked; 2 of 3 talked about presenting themselves on paper only after a question named the CV (02, 03). What they raised first: openings scattered across sites (01, 02, 03) and not being able to tell whether they qualify (02, 03). Recorded in `DECISIONS.md` line 2.

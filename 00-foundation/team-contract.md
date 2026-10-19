@@ -16,6 +16,12 @@ Accountabilities below say who makes sure something happens. They do not say who
 
 Team of 2. Sandro carries Build plus the deadline half of Delivery. Elene carries Discovery plus the submission and milestone-tag half of Delivery.
 
+## How we track who did what
+- Every interview log names the asker and the logger in its header.
+- Every `DECISIONS.md` line ends with the owner's initials.
+- Individual work lives in `members/<github-username>/`, committed from that member's own account.
+- Git commit history is the record of who pushed what.
+
 ## How we work
 - **Channel:** [the specific group, by name]
 - **Standup:** [days and time, 15 minutes max]
