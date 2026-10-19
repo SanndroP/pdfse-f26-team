@@ -1,4 +1,4 @@
-# pdfse-f26-team
+# FirstSend (pdfse-f26-team)
 
 **Investigating:** a 3rd or 4th year KIU student struggles to turn what they have done into a CV at the moment they apply for an internship
 **Team:** Sandro Paikidze (@SanndroP) · Elene Kipiani (@Elene27)
