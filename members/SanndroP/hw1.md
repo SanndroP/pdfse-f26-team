@@ -16,7 +16,7 @@
 
 **One moment I broke the Mom Test, and what I asked instead next time** (name the log):
 
-In all three, question 4 asked what they would consider a solution. Logs 01 and 03 answered with a wished-for gathered list. Script v2 cuts that question. The replacement, for the next interview, is to show the last search: [interview-script-v2.md](../../01-discovery/interview-script-v2.md).
+In all three, question 4 asked what they would consider a solution. Logs 01 and 03 answered with a wished-for gathered list. The next interview should ask them to show the last search instead.
 
 ## 2. Pattern journal, Weeks 1 to 4
 
