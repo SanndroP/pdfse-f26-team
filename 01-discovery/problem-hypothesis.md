@@ -6,7 +6,7 @@ Committed before any real interview. The commit date is the proof. Verdict stays
 | Teammate | What I believe the real problem is |
 |---|---|
 | Sandro | A student loses the internship at the moment of applying, because what they have done does not become a CV a recruiter treats as enough. |
-| Elene | A late-year KIU student knows they have done projects and courses, but when one posting is open they freeze on what belongs on the page and what to leave off, so the application goes out late or never. |
+| Elene | [Elene writes her own sentence here before the first interview. Do not copy Sandro's.] |
 
 ## Step 2: The hypothesis we test first
 > **We believe** a KIU bachelor's student in the 3rd or 4th year who applied for an internship in the last six months

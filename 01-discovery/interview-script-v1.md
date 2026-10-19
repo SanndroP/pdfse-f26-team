@@ -26,19 +26,17 @@ We are Sandro and Elene, students in CS-PD. We are learning how students actuall
 - And then what happened? · Why was that a problem? · When was the last time that happened?
 - Can you show me? · What would that let you do that you can't now? · Silence: count to three.
 
-## Audit (filled in by Elene Kipiani, before first real interview)
+## Audit (filled in by the other teammate)
 | Q | Green / Amber / Red | Why | Fixed? |
 |---|---|---|---|
-| 1 | Green | Warm-up only; past/present fact, not leading. | n/a |
-| 2 | Green | Past-behavior walkthrough of one application. Core Mom Test shape. | n/a |
-| 3 | Green | Asks for a specific failed or empty application, not opinion. | n/a |
-| 4 | Amber | "What did that cost you?" is good, but easy to get vague answers ("stress"). Push for a number in the follow-up bank. | Yes · follow-up bank already has number push; asker must not settle for adjectives. |
-| 5 | Green | "What have you tried" + "show me" forces evidence of the current workaround. | n/a |
-| 6 | Green | Tests the alternate belief (finding openings) without pitching a job board. | n/a |
-| 7 | Green | Tests the alternate belief (skill match) without pitching skill quizzes. | n/a |
-| 8 | Green | Referral close; no solution talk. | n/a |
-| 9 | Green | Permission to return; still no pitch. | n/a |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
 
-No red questions. Amber Q4 is handled by insisting on a number (hours, deadline missed, reply that never came) before leaving the topic.
-
-Elene audited this before the first real interview. A script with an unfixed red question does not count as v1.
+Elene audits this before the first real interview. A script with an unfixed red question does not count as v1.
