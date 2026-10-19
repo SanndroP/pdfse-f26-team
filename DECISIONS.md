@@ -1,0 +1,1 @@
+Wk5 · Problem pick: a 3rd or 4th year KIU bachelor's student struggles to turn what they have done into a CV at the moment they apply for one internship posting · evidence: 01-discovery/problem-hypothesis.md · owner: SP
