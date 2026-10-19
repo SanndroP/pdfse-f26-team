@@ -1,1 +1,3 @@
 Wk5 · Problem pick: a 3rd or 4th year KIU bachelor's student struggles to turn what they have done into a CV at the moment they apply for one internship posting · evidence: 01-discovery/problem-hypothesis.md · owner: SP
+Wk4 · Prediction "students raise the CV unprompted" verdict: weakened; 0 of 3 raised it before we asked; not knowing whether they qualify for a posting promoted · evidence: 01-discovery/interview-logs/01-management-student-kiu.md, 02-civil-engineering-student.md, 03-physics-student.md · owner: EK
+Wk4 · Problem statement v1: students cannot tell from a posting whether they qualify, scoped to students seeking a first internship in their own field · evidence: 01-discovery/problem-statement.md, 01-discovery/synthesis/patterns-analysis.md · owner: EK
