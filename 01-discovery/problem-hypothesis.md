@@ -27,4 +27,4 @@ Committed before any real interview. The commit date is the proof. Verdict stays
 - [x] The "we are wrong if" line is copied to the top of your script and your log template
 
 ## After interviews (fill in Week 3)
-**Verdict:** [confirmed / weakened / killed] · **Evidence:** [links to logs] · Record the verdict in `DECISIONS.md`.
+**Verdict:** killed · **Evidence:** `interview-logs/01-cs-student-kutaisi.md`, `interview-logs/02-management-student-kutaisi.md`, `interview-logs/03-cs-student-kutaisi.md`. Gabi and Luka never mention a CV. Saba mentions a resume only inside the platform he wished for, after the solution question. All three name finding or filtering offers. Recorded as line 2 of `DECISIONS.md`.

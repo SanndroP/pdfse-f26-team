@@ -7,24 +7,11 @@
 ## Opening (2 min, word for word)
 We are Sandro and Elene, students in CS-PD. We are learning how students actually apply for internships. We are not selling anything, and we have nothing to show you. Is it okay if one of us takes notes? We will not use your name, your phone number, or your email.
 
-## Warm-up (2 min)
+## Questions
 1. What are you studying, and where are you in the degree?
-
-## Core (12 to 15 min): your own words, your own problem
 2. Walk me through the last time you applied for an internship or a job, from the moment you decided to apply until you sent it or stopped.
-3. Tell me about the last time an application went wrong, or went nowhere.
-4. What did that cost you? (Push for a number: hours, a deadline, a reply that never came.)
-5. What have you tried since then when you had to describe yourself on paper? Can you show me?
-6. Walk me through the last time you looked for an internship opening. Where did you look first, and what did you do next?
-7. Walk me through the last posting you read. What did you do when you were not sure you matched what it asked?
-
-## Close (2 min)
-8. Who else should we talk to about this?
-9. Could we come back when we have something to show you?
-
-## Follow-up bank
-- And then what happened? · Why was that a problem? · When was the last time that happened?
-- Can you show me? · What would that let you do that you can't now? · Silence: count to three.
+3. What is a difficulty you hit while looking for an internship or a job offer that suits you?
+4. What would you consider a solution for this problem?
 
 ## Audit (filled in by the other teammate)
 | Q | Green / Amber / Red | Why | Fixed? |
@@ -33,10 +20,5 @@ We are Sandro and Elene, students in CS-PD. We are learning how students actuall
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-| 9 | | | |
 
 Elene audits this before the first real interview. A script with an unfixed red question does not count as v1.

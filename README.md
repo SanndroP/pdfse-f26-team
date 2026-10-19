@@ -1,6 +1,6 @@
 # pdfse-f26-team
 
-**Investigating:** a 3rd or 4th year KIU student struggles to turn what they have done into a CV at the moment they apply for an internship
+**Investigating:** a 4th-year KIU student who is already searching cannot get from a long list of internships to one that fits. The earlier CV prediction is killed in DECISIONS.md.
 **Team:** Sandro Paikidze (@SanndroP) · Elene Kipiani (@Elene27)
 
 | Link | Status |

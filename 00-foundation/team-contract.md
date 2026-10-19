@@ -22,6 +22,7 @@ Team of 2. Sandro carries Build plus the deadline half of Delivery. Elene carrie
 - **Response window:** messages acknowledged within [X] hours between [start] and [end]
 - **Silent teammate with a deadline near:** the other member follows up after [X] hours, then names it in the team channel
 - **Demo-ready:** any member can screen-share the current product state in any lab, on 2 minutes notice
+- **Tracking who did what:** each member commits from their own GitHub account, every `DECISIONS.md` line names an owner, and individual work lives in `members/<github-username>/`.
 
 ## How we decide
 Small stuff: any two members. Direction: evidence first, then majority; the dissent gets one sentence in the record. From Week 3, product decisions go in `DECISIONS.md` with a link to their evidence. That file is the team memory; keep it honest.
