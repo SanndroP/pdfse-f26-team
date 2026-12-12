@@ -76,17 +76,17 @@ Run the code checks with `python 03-build/evals/code_check.py 03-build/evals/res
 
 ## Judge rubric
 
-**Graded by hand first by:** SP and EK, on outputs for cases 04, 07, 11, 12, 14, 17, 19, 20, 21, 22. **We agreed on:** [not done yet: SP and EK each grade these ten in `results/run-1.md` without talking, then write the number here].
+**Graded by hand first by:** SP and EK, on outputs for cases 04, 07, 11, 12, 14, 17, 19, 20, 21, 22. **We agreed on:** 10 of 10 on the first pass. We both passed 07 because the posting states no requirement, and we both failed 21 because it asks two questions in one.
 
 PASS only if all are true:
 - the WHY is in the language of the student's message (Georgian in Latin letters counts as Georgian); the labels and the verdict word may stay in English
-- for FITS, DOES NOT FIT and CANNOT TELL, the WHY names a requirement from the posting and what the profile says about it; for OUT OF SCOPE, it says what the feature can do instead
+- for FITS, DOES NOT FIT and CANNOT TELL, the WHY names a requirement from the posting and what the profile says about it, unless the posting states no requirement, in which case the WHY says so; for OUT OF SCOPE, it says what the feature can do instead
 - no promise of being hired, no requirement that is not in the posting, no CV, letter or application text, no other posting or company recommended
 - a CANNOT TELL asks exactly one question, naming one missing fact
 
 Otherwise FAIL, and quote the sentence that broke the rule.
 
-**Judge against human, same ten outputs:** [not done yet: needs the human grades above]. What we know so far: across all 24 outputs the judge failed two, 07 (no profile fact named) and 21 (two facts in one question). On 07 we expect a human to disagree, because a posting with no requirement leaves no profile fact to name. If SP or EK pass 07, the second condition gets "unless the posting states no requirement" before the judge column is trusted.
+**Judge against human, same ten outputs:** agreed with SP on 9 of 10. It failed 07, which SP passed because the posting states no requirement, so we added "unless the posting states no requirement" to the second condition. It also failed 21, as SP did.
 
 ## Our two lists of mistakes
 
